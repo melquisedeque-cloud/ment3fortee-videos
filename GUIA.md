@@ -24,3 +24,22 @@ Meta: 1.000 seguidores e depois renda extra. Ordem de importância: compartilham
 ## Técnica
 - `pip install cairocffi --break-system-packages`. Exemplo completo em estudio/exemplo-pedras (cena.py e trilha.py). É referência de técnica; não repetir a cena.
 - Ver de 6 a 8 quadros antes do render final e corrigir sobreposição, corte ou texto ilegível.
+
+## Teste de ganchos (obrigatório em todo vídeo)
+Objetivo: descobrir qual tipo de gancho rende mais. Usar 1 tipo por vídeo, em rodízio nesta ordem, continuando do último em historico.csv (coluna tipo_gancho):
+1. curiosidade — abre uma pergunta que só o vídeo responde. Ex.: "Não comece 2027 antes de ler isso."
+2. contraste — opõe duas ideias. Ex.: "Você não está atrasado. Está cansado."
+3. numero — promete uma quantidade e cumpre no vídeo. Ex.: "3 pesos que você não precisa carregar." Nunca inventar estatística.
+4. erro_comum — aponta um hábito com acolhimento, sem culpar. Ex.: "Você chama de preguiça. É cansaço."
+5. mini_historia — começa no meio de uma cena. Ex.: "Ela quase desistiu no último degrau." História claramente simbólica; nunca apresentar ficção como caso real.
+Os exemplos só ilustram o tipo; criar frases novas. Durante o teste, manter parecidos a duração (20 a 35 s), a pergunta final e o estilo da legenda, para a comparação ser justa.
+
+Ao gravar em historico.csv, preencher tipo_gancho com um dos nomes acima e usar um leitor/gravador de CSV, para respeitar vírgulas e aspas.
+
+### Leitura aos domingos
+- Ligar os vídeos do Metricool ao historico.csv pela data e pelo texto da legenda. Contar só vídeos com pelo menos 3 dias no ar.
+- Atualizar em APRENDIZADOS.md a tabela: tipo, nº de vídeos, mediana de visualizações, e compartilhamentos, comentários e curtidas por 100 visualizações.
+- Usar mediana, para 1 vídeo que estourou não distorcer. Citar esse vídeo à parte.
+- Com menos de 3 vídeos em algum tipo, escrever "ainda sem conclusão" e seguir o rodízio.
+- Com 3 ou mais em todos os tipos: apontar o líder como indício, não prova. A partir daí, 2 de cada 4 vídeos usam os 2 melhores tipos e os outros 2 continuam testando os demais.
+- Seguidores ganhos: comparar só por semana; o Metricool não informa seguidores por vídeo.
