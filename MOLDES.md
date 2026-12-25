@@ -8,10 +8,12 @@ Só quando o dono enviar um vídeo de referência. Não há varredura automátic
 3. Escrever o molde no formato abaixo. Anúncio pode ter alcance pago: seus números não provam que o formato cresce sozinho.
 
 ## Ritmo dos vídeos
-- Segunda, quinta e sexta (dia da publicação): ritmo `normal`.
-- Quarta: ritmo `acelerado`, com o molde 2. É o único teste de ritmo da semana.
+Pelo dia da publicação:
+- Segunda e quinta: ritmo `normal`, COM narração.
+- Quarta: ritmo `acelerado`, com o molde 2, sem narração.
+- Sexta: ritmo `normal`, sem narração. É a comparação dos outros três.
 - O tipo de gancho segue o rodízio do GUIA.md nos dois ritmos.
-- Preencher as colunas `ritmo` e `molde` do historico.csv.
+- Preencher as colunas `ritmo`, `molde` e `narracao` (`sim` ou `nao`) do historico.csv.
 
 ## Molde 1: uma-acao-muda-a-cena
 Fonte: vídeos próprios de 24 e 25/12/2026.
@@ -34,6 +36,6 @@ Regras: legibilidade vence velocidade; cada tela precisa dar tempo de ler em voz
 Resultado: ainda não testado
 
 ## Leitura aos domingos
-- Comparar `normal` e `acelerado` pela mediana de visualizações e por compartilhamentos e comentários por 100 visualizações, só com vídeos de 3 dias ou mais no ar.
-- Com menos de 3 vídeos acelerados, escrever "ainda sem conclusão". Depois disso, o melhor é indício, não prova, porque dia, tema e gancho também variam.
+- Comparar `normal` sem narração com `acelerado`, e `normal` sem narração com `normal` narrado, pela mediana de visualizações e por compartilhamentos e comentários por 100 visualizações, só com vídeos de 3 dias ou mais no ar.
+- Com menos de 3 vídeos de um dos lados da comparação, escrever "ainda sem conclusão". Depois disso, o melhor é indício, não prova, porque dia, tema e gancho também variam. Os vídeos até 25/12/2026 têm a capa antiga: não misturar com os novos.
 - Atualizar a linha Resultado de cada molde.
