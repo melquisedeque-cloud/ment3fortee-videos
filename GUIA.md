@@ -43,3 +43,8 @@ Ao gravar em historico.csv, preencher tipo_gancho com um dos nomes acima e usar 
 - Com menos de 3 vídeos em algum tipo, escrever "ainda sem conclusão" e seguir o rodízio.
 - Com 3 ou mais em todos os tipos: apontar o líder como indício, não prova. A partir daí, 2 de cada 4 vídeos usam os 2 melhores tipos e os outros 2 continuam testando os demais.
 - Seguidores ganhos: comparar só por semana; o Metricool não informa seguidores por vídeo.
+
+## Moldes e ritmo
+- Ler MOLDES.md antes de criar a cena. Quarta-feira (dia da publicação) é o vídeo de ritmo acelerado; nos outros dias, ritmo normal.
+- Conferir o movimento com `python3 estudio/desmontar.py videos/AAAA-MM-DD.mp4 PASTA_TEMPORARIA`. No acelerado, se a mediana de movimento_por_segundo ficar abaixo de 2,5, aumentar o movimento uma vez, sem perder leitura.
+- Outro exemplo de técnica: estudio/2026-12-25-janelas. Não repetir a cena.
