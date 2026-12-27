@@ -23,7 +23,7 @@ Ritmo: normal | Duração: 28 a 32 s | Texto: muda a cada 4 s | Movimento median
 - 12-16 s: acontece a ação que muda a cena
 - 16-24 s: a mudança se espalha e o cenário se transforma
 - Final: pergunta curta com a cena já transformada
-Resultado: ainda não testado
+Resultado (27/12/2026): 1 vídeo com 3 dias no ar (24/12): 359 visualizações, 2 comentários, 2 compartilhamentos. Ainda sem conclusão.
 
 ## Molde 2: ritmo-acelerado
 Fonte: ritmo de um anúncio de 45,8 s enviado pelo dono (sem números informados; nicho diferente).
@@ -33,7 +33,7 @@ Ritmo: acelerado | Duração: 20 a 28 s | Texto: tela nova a cada 1,5 a 2,5 s, c
 - 8-18 s: a câmera anda ou muda de enquadramento a cada 3 a 5 s; a virada acontece por volta da metade
 - Final, 4 s ou mais: ritmo desacelera e a pergunta fica parada para dar tempo de ler
 Regras: legibilidade vence velocidade; cada tela precisa dar tempo de ler em voz baixa. Sem flashes nem piscadas rápidas de tela inteira.
-Resultado: ainda não testado
+Resultado (27/12/2026): ainda não testado; primeiro vídeo previsto para quarta, 30/12.
 
 ## Leitura aos domingos
 - Comparar `normal` sem narração com `acelerado`, e `normal` sem narração com `normal` narrado, pela mediana de visualizações e por compartilhamentos e comentários por 100 visualizações, só com vídeos de 3 dias ou mais no ar.
